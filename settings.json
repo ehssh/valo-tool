@@ -1,0 +1,53 @@
+{
+    // Optional. Any key left out keeps its default. Everything here can be changed from the
+    // in-game menu (F1), which rewrites this file when it saves. Every key is in README.md.
+
+    // --- DMA ---
+    "device": "fpga://algo=0",
+    "memmap_auto": true,
+    "background_refresh": false,
+    "allow_paged_reads": false,
+    "fpga_register_fix": false,
+
+    // --- timing ---
+    "tick_interval_us": 2000,
+    "resolve_interval_ms": 100,
+    "chain_interval_ms": 1000,
+
+    // --- enemies ---
+    "max_sane_health": 200,
+    "assumed_max_health": 100,
+    "min_mesh_world_distance": 500,
+
+    // --- fallback box shape (world units around the RootComponent / capsule centre) ---
+    // Used when the skeleton can't be read, or with "box_from_bones": false.
+    "box_head_above": 90,
+    "box_foot_below": 100,
+    "box_radius": 38,
+
+    // --- skeleton ---
+    "skeleton": true,
+    "box_from_bones": true,
+    "bone_box_padding": 0.06,
+    "max_bone_distance": 3000,
+    "skeleton_color": "#FFFFFF",
+    "skeleton_thickness": 1,
+
+    // --- drawing ---
+    "esp_enabled": true,
+    "box": true,
+    "box_outline": true,
+    "vsync": true,
+    "stale_ms": 500,
+    "box_color": "#F02C56",
+    "outline_color": "#202020",
+    "bar_bg_color": "#282828",
+    "box_thickness": 2,
+    "health_bar": true,
+
+    // --- menu (F1) ---
+    "menu_accent": "#F02C56",
+    "menu_scale": 1.0,
+    "menu_x": -1,
+    "menu_y": -1
+}
